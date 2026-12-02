@@ -14,7 +14,7 @@ Edit `src/index.html`, then:
 
 ## First-time setup
 
-1. Create the DNS zone, then copy every existing record into it (email depends on them: Google Workspace MX, SPF, DMARC, Google site verification, and the SES DKIM records used for Spool's account email).
+1. Create the DNS zone, then copy the existing records into it from `infra/dns-records.json` (email depends on them: Google Workspace MX, SPF, DMARC, Google site verification, and the SES DKIM records used for Spool's account email). Keep that file up to date if records change.
 2. Switch the domain's nameservers at the registrar to the zone's four nameservers.
 3. Deploy the stack, then upload:
 

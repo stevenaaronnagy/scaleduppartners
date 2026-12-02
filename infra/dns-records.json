@@ -1,0 +1,68 @@
+{
+  "Comment": "getscaledup.co records copied from Wix: Google Workspace email, site verification, DMARC, and the SES DKIM records for Spool's account email. The apex and www records for the website are created by the scaledup-website stack.",
+  "Changes": [
+    {
+      "Action": "UPSERT",
+      "ResourceRecordSet": {
+        "Name": "getscaledup.co.",
+        "Type": "MX",
+        "TTL": 3600,
+        "ResourceRecords": [
+          { "Value": "10 aspmx.l.google.com." },
+          { "Value": "20 alt1.aspmx.l.google.com." },
+          { "Value": "30 alt2.aspmx.l.google.com." },
+          { "Value": "40 alt3.aspmx.l.google.com." },
+          { "Value": "50 alt4.aspmx.l.google.com." }
+        ]
+      }
+    },
+    {
+      "Action": "UPSERT",
+      "ResourceRecordSet": {
+        "Name": "getscaledup.co.",
+        "Type": "TXT",
+        "TTL": 3600,
+        "ResourceRecords": [
+          { "Value": "\"google-site-verification=DdYhEJKnqq5g4Pt725mcz7D2CfEc7XPW7SabkJxqRfc\"" },
+          { "Value": "\"v=spf1 include:_spf.google.com ~all\"" }
+        ]
+      }
+    },
+    {
+      "Action": "UPSERT",
+      "ResourceRecordSet": {
+        "Name": "_dmarc.getscaledup.co.",
+        "Type": "TXT",
+        "TTL": 3600,
+        "ResourceRecords": [{ "Value": "\"v=DMARC1; p=none; rua=mailto:info@getscaledup.co\"" }]
+      }
+    },
+    {
+      "Action": "UPSERT",
+      "ResourceRecordSet": {
+        "Name": "4esz56ovsdoiouvhm2qbrmudfretd6xn._domainkey.getscaledup.co.",
+        "Type": "CNAME",
+        "TTL": 3600,
+        "ResourceRecords": [{ "Value": "4esz56ovsdoiouvhm2qbrmudfretd6xn.dkim.amazonses.com" }]
+      }
+    },
+    {
+      "Action": "UPSERT",
+      "ResourceRecordSet": {
+        "Name": "3rzpesgyoxgerb2aw2iaxxqmyunube2p._domainkey.getscaledup.co.",
+        "Type": "CNAME",
+        "TTL": 3600,
+        "ResourceRecords": [{ "Value": "3rzpesgyoxgerb2aw2iaxxqmyunube2p.dkim.amazonses.com" }]
+      }
+    },
+    {
+      "Action": "UPSERT",
+      "ResourceRecordSet": {
+        "Name": "4ukygnd4uxhqdyki6af7v4ekl3nr4sr2._domainkey.getscaledup.co.",
+        "Type": "CNAME",
+        "TTL": 3600,
+        "ResourceRecords": [{ "Value": "4ukygnd4uxhqdyki6af7v4ekl3nr4sr2.dkim.amazonses.com" }]
+      }
+    }
+  ]
+}
