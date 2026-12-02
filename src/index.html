@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Scaled Up Partners</title>
+<meta name="description" content="Scaled Up Partners, LLC is a software company in Austin, Texas that designs, builds and runs its own apps, including Spool Journal.">
+<meta property="og:title" content="Scaled Up Partners">
+<meta property="og:description" content="A software company in Austin, Texas. Makers of Spool Journal.">
+<meta property="og:image" content="https://getscaledup.co/assets/icon-512.png">
+<link rel="icon" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<style>
+  /* Scaled Up Partners. One dark, single-look page built from the logo: deep navy, circuit cyan, gold.
+     Layout: a centred column with the shield as the hero, then products and contact. */
+  @font-face { font-family: 'Orbitron'; font-weight: 600; font-display: swap; src: url('assets/fonts/orbitron-600.woff2') format('woff2'); }
+  @font-face { font-family: 'Inter'; font-weight: 400; font-display: swap; src: url('assets/fonts/inter-400.woff2') format('woff2'); }
+  @font-face { font-family: 'Inter'; font-weight: 500; font-display: swap; src: url('assets/fonts/inter-500.woff2') format('woff2'); }
+  @font-face { font-family: 'Inter'; font-weight: 600; font-display: swap; src: url('assets/fonts/inter-600.woff2') format('woff2'); }
+  :root {
+    --bg: #0e1a23;
+    --bg-deep: #08111a;
+    --panel: #132531;
+    --line: #213847;
+    --text: #e6f2f5;
+    --muted: #93aab4;
+    --cyan: #6fdde9;
+    --gold: #e8b83a;
+    --wide: 'Orbitron', 'Eurostile', 'Segoe UI', system-ui, sans-serif;
+    --body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: radial-gradient(120% 900px at 50% 0%, #17303f 0%, var(--bg) 60%, var(--bg-deep) 100%) no-repeat, var(--bg-deep);
+    color: var(--text);
+    font: 400 17px/1.65 var(--body);
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--cyan); text-underline-offset: 3px; }
+  a:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; border-radius: 6px; }
+  .wrap { max-width: 960px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+  header { padding-block: 22px; }
+  header .wrap { display: flex; align-items: center; gap: 12px; }
+  header img { width: 30px; height: auto; }
+  .word { font: 600 0.95rem/1 var(--wide); letter-spacing: 0.14em; text-transform: uppercase; color: var(--cyan); }
+  .hero { text-align: center; padding-block: 36px 72px; display: grid; justify-items: center; gap: 22px; }
+  .hero img.shield { width: min(240px, 60vw); height: auto; filter: drop-shadow(0 0 40px rgba(111, 221, 233, 0.18)); }
+  h1 {
+    margin: 0; font: 600 clamp(2rem, 6vw, 3.4rem)/1.1 var(--wide); letter-spacing: 0.06em; text-transform: uppercase;
+    color: var(--cyan); text-shadow: 0 0 24px rgba(111, 221, 233, 0.35); text-wrap: balance;
+  }
+  .hero p { margin: 0; max-width: 52ch; color: var(--muted); font-size: 1.15rem; }
+  .label { font: 600 0.75rem/1 var(--wide); letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); }
+  section { padding-block: 56px; border-top: 1px solid var(--line); }
+  h2 { margin: 12px 0 0; font: 600 1.7rem/1.25 var(--body); letter-spacing: -0.01em; text-wrap: balance; }
+  .product {
+    margin-top: 28px; display: grid; grid-template-columns: auto 1fr auto; gap: 22px; align-items: center;
+    background: var(--panel); border: 1px solid var(--line); border-radius: 20px; padding: 24px;
+  }
+  .product img { width: 72px; height: 72px; border-radius: 17px; }
+  .product h3 { margin: 0; font: 600 1.25rem/1.3 var(--body); }
+  .product p { margin: 4px 0 0; color: var(--muted); }
+  .product .go { font-weight: 600; white-space: nowrap; text-decoration: none; border: 1px solid var(--cyan); border-radius: 999px; padding: 10px 18px; }
+  .product .go:hover { background: rgba(111, 221, 233, 0.1); }
+  @media (max-width: 620px) { .product { grid-template-columns: auto 1fr; } .product .go { grid-column: 1 / -1; justify-self: start; } }
+  .facts { margin-top: 28px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .fact { border-left: 2px solid var(--gold); padding: 2px 0 2px 16px; min-width: 0; }
+  .fact b { display: block; font-weight: 600; }
+  .fact span { color: var(--muted); overflow-wrap: anywhere; }
+  .fact .email { color: var(--cyan); user-select: all; }
+  @media (max-width: 700px) { .facts { grid-template-columns: 1fr; } }
+  footer { padding-block: 28px 44px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
+  footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <img src="assets/shield.png" alt="">
+    <span class="word">Scaled Up Partners</span>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <img class="shield" src="assets/shield.png" alt="Scaled Up Partners shield logo" width="364" height="430">
+    <h1>Scaled Up Partners</h1>
+    <p>We're a software company in Austin, Texas. We design, build and run our own apps, with care for the people who use them.</p>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <span class="label">Our apps</span>
+      <h2>What we make</h2>
+      <article class="product">
+        <img src="assets/spool-icon.png" alt="Spool Journal app icon">
+        <div>
+          <h3>Spool Journal</h3>
+          <p>A journal for iPhone that turns every day into a thread, dyed by your mood. Every week becomes a tapestry. Coming soon to the App Store.</p>
+        </div>
+        <a class="go" href="https://spooljournal.com">Visit spooljournal.com →</a>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <span class="label">Contact</span>
+      <h2>Get in touch</h2>
+      <div class="facts">
+        <div class="fact"><b>Email</b><span class="email">info@getscaledup.co</span></div>
+        <div class="fact"><b>Based in</b><span>Austin, Texas, USA</span></div>
+        <div class="fact"><b>Company</b><span>Scaled Up Partners, LLC</span></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Scaled Up Partners, LLC</span>
+    <span>Spool Journal: <a href="https://spooljournal.com/privacy">Privacy</a> · <a href="https://spooljournal.com/terms">Terms</a> · <a href="https://spooljournal.com/support">Support</a></span>
+  </div>
+</footer>
+</body>
+</html>
