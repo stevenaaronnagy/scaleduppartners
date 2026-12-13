@@ -95,7 +95,10 @@
   .product p { margin: 6px 0 0; color: var(--muted); }
   .product .go { font-weight: 600; white-space: nowrap; text-decoration: none; border: 1px solid var(--cyan); border-radius: 999px; padding: 10px 18px; }
   .product .go:hover { background: rgba(111, 221, 233, 0.1); }
-  @media (max-width: 680px) { .product { grid-template-columns: auto 1fr; } .product .go { grid-column: 1 / -1; justify-self: start; } }
+  .product .go.solid { background: var(--cyan); border-color: var(--cyan); color: #06222a; }
+  .product .go.solid:hover { background: #8fe7f0; }
+  .product .links { display: grid; gap: 10px; justify-items: stretch; text-align: center; }
+  @media (max-width: 680px) { .product { grid-template-columns: auto 1fr; } .product .go, .product .links { grid-column: 1 / -1; justify-self: start; } .product .links { justify-items: start; } }
 
   .about { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 40px; align-items: start; }
   .about p { margin: 16px 0 0; color: var(--muted); }
@@ -200,11 +203,14 @@
         <article class="product">
           <img src="assets/bragpack-icon.png" alt="Bragpack app icon" width="76" height="76">
           <div>
-            <span class="tag">iPhone app · coming soon</span>
+            <span class="tag">iPhone app · on the App Store</span>
             <h3>Bragpack</h3>
             <p>A career wins journal. Log a work win in seconds, watch it level up from Common to Legendary, and play your best hand at review time.</p>
           </div>
-          <a class="go" href="https://www.bragpack.app">bragpack.app →</a>
+          <div class="links">
+            <a class="go solid" href="https://apps.apple.com/us/app/bragpack-career-wins/id6846579379">Download on the App Store</a>
+            <a class="go" href="https://www.bragpack.app">bragpack.app →</a>
+          </div>
         </article>
         <article class="product">
           <img src="assets/lendlens-icon.png" alt="LendLens logo mark" width="76" height="76">
